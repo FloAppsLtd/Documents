@@ -79,12 +79,12 @@ Restoring from backups is tested frequently.
 ### Closing an installation
 
 If a FloMembers installation is closed, remaining backups are removed gradually over a period of 12 months. In the event client wants to transfer their data from one system to another, data can be downloaded in MS Excel format. In some services this may require Flo Apps' assistance.
- 
+
 ## Server Level Security
 
 We protect servers in following ways:
 
- 1. Operating systems and server software are updated regularly. 
+ 1. Operating systems and server software are updated regularly.
  1. We run automated software to scan server security.
  1. Server-wide firewalls are in place to regulate network traffic.
  1. Logs are kept for an extended period of time.
@@ -177,9 +177,9 @@ For FloMembers Mini clients, we're using Google AdSense to show ads.
 
 FloMembers users can use their Google credentials to log in.
 
-### Maventa
+### Inexchange
 
-Invoice-related data is transferred to [Maventa](https://maventa.com/) when e-invoices are sent. Client can delete this data via Maventa panel.
+Invoice-related data is transferred to [Inexchange](https://inexchange.com/) when e-invoices are sent. Client can delete this data via Inexchange panel.
 
 ### ManageWP
 
@@ -280,7 +280,7 @@ You may contact us at any time for requests related to your expanded rights, we 
  - Right to ratification: we will update any information about you, which you wish to correct, amend or delete.
  - The right to access: we will describe the data we collect and how it is used.
  - The right to portability: we will provide an export of the data we have about you.
- 
+
 Flo Apps Ltd is also prepared to accept clients' audit requests as they may arise.
 
 For information concerning Flo Apps's handling of personal data, please contact Flo Apps via email at feedback@floapps.com
